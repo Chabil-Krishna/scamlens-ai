@@ -1,0 +1,12 @@
+.venv/
+__pycache__/
+*.pyc
+.env
+node_modules/
+dist/
+.vscode/
+.ipynb_checkpoints/
+.pytest_cache/
+data/raw/
+models/*.pkl
+models/*.joblib
