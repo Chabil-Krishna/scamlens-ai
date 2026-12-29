@@ -1,7 +1,11 @@
 import re
 
-from predict import predict_message
-from url_detector import analyze_url
+if __package__:
+    from .predict import predict_message
+    from .url_detector import analyze_url
+else:
+    from predict import predict_message
+    from url_detector import analyze_url
 
 SCAM_PATTERNS = {
     "Artificial urgency": {
